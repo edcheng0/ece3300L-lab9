@@ -23,7 +23,7 @@
 | [`seg7_driver_tb.v`](verilog/sim/seg7_driver_tb.v) | Self-checking testbench for the seven-segment driver |
 | [`nexys_a7_100t.xdc`](verilog/constraints/nexys_a7_100t.xdc) | Pin constraints for the Nexys A7-100T |
 
-## Part 1 – Vending Machine
+## Vending Machine
 
 A vending machine controller for a 25¢ item that accepts nickels, dimes, and quarters, built around a Moore FSM. It dispenses the item and returns change on the `r5`, `r10`, and `r20` LEDs, and the seven-segment display shows the total inserted and the change due. The FSM and the display driver were verified with self-checking testbenches.
 
