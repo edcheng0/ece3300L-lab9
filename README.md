@@ -37,4 +37,4 @@ A vending machine controller for a 25¢ item that accepts nickels, dimes, and qu
 
 **Demo video:**
 
-[![Demo Video](screenshots/part1_demo_thumbnail.png)](PASTE_VIDEO_LINK_HERE)
+[![Demo Video](screenshots/part1_demo_thumbnail.png)](https://github.com/user-attachments/assets/97f7b298-63db-4bc7-92a2-81c817859f7e)
